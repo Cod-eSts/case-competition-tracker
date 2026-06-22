@@ -1,0 +1,689 @@
+[
+  {
+    "id": "airtel-icreate",
+    "name": "iCreate",
+    "company": "Airtel",
+    "category": "Telecom",
+    "platform": "Unstop",
+    "estimatedLaunch": {
+      "start": 7,
+      "end": 8
+    },
+    "status": "not_announced",
+    "urls": {
+      "unstop": "https://unstop.com/competitions?searchQuery=Airtel+iCreate",
+      "company": "https://www.airtel.in/careers"
+    },
+    "searchKeywords": [
+      "Airtel iCreate",
+      "Airtel case competition 2026"
+    ],
+    "lastChecked": "2026-06-14T14:03:30.518Z",
+    "timeline": [],
+    "notes": "Teams of 3; video submission → mentorship → Grand Finale. Prizes: ₹2-5L + PPOs/PPIs.",
+    "alerts": []
+  },
+  {
+    "id": "godrej-loud",
+    "name": "LOUD",
+    "company": "Godrej",
+    "category": "FMCG/Conglomerate",
+    "platform": "Unstop",
+    "estimatedLaunch": {
+      "start": 7,
+      "end": 9
+    },
+    "status": "not_announced",
+    "urls": {
+      "unstop": "https://unstop.com/competitions?searchQuery=Godrej+LOUD",
+      "company": "https://godrejcareers.com"
+    },
+    "searchKeywords": [
+      "Godrej LOUD",
+      "Godrej Live Out Ur Dream 2026"
+    ],
+    "lastChecked": "2026-06-14T14:03:35.882Z",
+    "timeline": [],
+    "notes": "Live Out Ur Dream. Business case challenge for MBA students.",
+    "alerts": []
+  },
+  {
+    "id": "flipkart-wired",
+    "name": "WiRED",
+    "company": "Flipkart",
+    "category": "E-Commerce/Tech",
+    "platform": "Unstop",
+    "estimatedLaunch": {
+      "start": 7,
+      "end": 8
+    },
+    "status": "not_announced",
+    "urls": {
+      "unstop": "https://unstop.com/competitions?searchQuery=Flipkart+WiRED",
+      "company": "https://www.flipkartcareers.com"
+    },
+    "searchKeywords": [
+      "Flipkart WiRED",
+      "Flipkart case competition 2026"
+    ],
+    "lastChecked": "2026-06-14T14:03:43.338Z",
+    "timeline": [],
+    "notes": "Season 10 expected. Multiple tracks: Business, HR, Supply Chain, Product. Grand Finale at Flipkart Bengaluru.",
+    "alerts": []
+  },
+  {
+    "id": "cipla-ascend",
+    "name": "Ascend",
+    "company": "Cipla",
+    "category": "Pharma",
+    "platform": "Unstop",
+    "estimatedLaunch": {
+      "start": 8,
+      "end": 9
+    },
+    "status": "not_announced",
+    "urls": {
+      "unstop": "https://unstop.com/competitions?searchQuery=Cipla+Ascend",
+      "company": "https://www.cipla.com/careers"
+    },
+    "searchKeywords": [
+      "Cipla Ascend",
+      "Cipla case competition 2026"
+    ],
+    "lastChecked": "2026-06-14T14:03:47.350Z",
+    "timeline": [],
+    "notes": "⚠️ May not run in 2026 — no 2025 edition found. Cipla focuses on 'ALIVE' internship program. Verify with placement cell.",
+    "alerts": []
+  },
+  {
+    "id": "accenture-bsc",
+    "name": "B-School Challenge (TAP Futurist)",
+    "company": "Accenture",
+    "category": "Consulting/IT",
+    "platform": "Unstop",
+    "estimatedLaunch": {
+      "start": 7,
+      "end": 8
+    },
+    "status": "not_announced",
+    "urls": {
+      "unstop": "https://unstop.com/competitions?searchQuery=Accenture+B-School+Challenge",
+      "company": "https://www.accenture.com/in-en/careers"
+    },
+    "searchKeywords": [
+      "Accenture B-School Challenge",
+      "Accenture TAP Futurist 2026"
+    ],
+    "lastChecked": "2026-06-14T14:03:51.339Z",
+    "timeline": [],
+    "notes": "Teams of 4; quiz → business simulation → case submission → Grand Finale. Season 10 expected.",
+    "alerts": []
+  },
+  {
+    "id": "hdfc-life-aspire",
+    "name": "Aspire",
+    "company": "HDFC Life",
+    "category": "Insurance/Finance",
+    "platform": "Unstop",
+    "estimatedLaunch": {
+      "start": 9,
+      "end": 10
+    },
+    "status": "not_announced",
+    "urls": {
+      "unstop": "https://unstop.com/competitions?searchQuery=HDFC+Life+Aspire",
+      "company": "https://www.hdfclife.com/about-us/career"
+    },
+    "searchKeywords": [
+      "HDFC Life Aspire",
+      "HDFC Life case competition 2026"
+    ],
+    "lastChecked": "2026-06-14T14:03:56.151Z",
+    "timeline": [],
+    "notes": "Aspire 2.0; teams of 2-3; aptitude assessment → executive summary → detailed case submission. Prizes: ₹1L winner.",
+    "alerts": []
+  },
+  {
+    "id": "castrol-powerup",
+    "name": "Power Up 2.0",
+    "company": "Castrol",
+    "category": "Oil & Gas",
+    "platform": "Unstop",
+    "estimatedLaunch": {
+      "start": 8,
+      "end": 9
+    },
+    "status": "not_announced",
+    "urls": {
+      "unstop": "https://unstop.com/competitions?searchQuery=Castrol+Power+Up",
+      "company": "https://www.castrol.com/en_in/india.html"
+    },
+    "searchKeywords": [
+      "Castrol Power Up",
+      "Castrol case competition 2026"
+    ],
+    "lastChecked": "2026-06-14T14:04:00.645Z",
+    "timeline": [],
+    "notes": "Invite-only to select B-schools (IIM Lucknow, XLRI, IIMK, SIBM Pune, etc). 1st-year MBA. Sales/Marketing/Supply Chain cases. ₹1L + PPIs.",
+    "alerts": []
+  },
+  {
+    "id": "tvs-credit-epic",
+    "name": "E.P.I.C",
+    "company": "TVS Credit",
+    "category": "Finance/NBFC",
+    "platform": "Unstop",
+    "estimatedLaunch": {
+      "start": 7,
+      "end": 8
+    },
+    "status": "not_announced",
+    "urls": {
+      "unstop": "https://unstop.com/competitions?searchQuery=TVS+Credit+EPIC",
+      "company": "https://www.tvscredit.com/careers"
+    },
+    "searchKeywords": [
+      "TVS Credit EPIC",
+      "TVS Credit E.P.I.C 2026"
+    ],
+    "lastChecked": "2026-06-14T14:04:04.714Z",
+    "timeline": [],
+    "notes": "Enrich, Perform, Innovate, Challenge. Season 8 expected. Multiple tracks: Strategy, Finance, IT, Analytics. Up to ₹1L + PPIs.",
+    "alerts": []
+  },
+  {
+    "id": "asian-paints-canvas",
+    "name": "Canvas",
+    "company": "Asian Paints",
+    "category": "Manufacturing/Paint",
+    "platform": "Unstop",
+    "estimatedLaunch": {
+      "start": 8,
+      "end": 9
+    },
+    "status": "not_announced",
+    "urls": {
+      "unstop": "https://unstop.com/competitions?searchQuery=Asian+Paints+Canvas",
+      "company": "https://www.asianpaints.com/more/careers.html"
+    },
+    "searchKeywords": [
+      "Asian Paints Canvas",
+      "Asian Paints case competition 2026"
+    ],
+    "lastChecked": "2026-06-14T14:04:08.648Z",
+    "timeline": [],
+    "notes": "Invite-based to select B-schools. 2nd-year MBA only; teams of 3. Campus rounds → mentorship → Grand Finale with MD & CEO in Mumbai.",
+    "alerts": []
+  },
+  {
+    "id": "ultratech-ultraquest",
+    "name": "UltraQuest",
+    "company": "UltraTech Cement",
+    "category": "Manufacturing/Cement",
+    "platform": "Unstop",
+    "estimatedLaunch": {
+      "start": 1,
+      "end": 2
+    },
+    "status": "completed",
+    "urls": {
+      "unstop": "https://unstop.com/competitions?searchQuery=UltraTech+UltraQuest",
+      "company": "https://www.ultratechcement.com/about-us/career"
+    },
+    "searchKeywords": [
+      "UltraTech UltraQuest",
+      "UltraTech case competition 2026"
+    ],
+    "lastChecked": "2026-06-14T14:04:15.665Z",
+    "timeline": [
+      {
+        "event": "Season 3 Registration",
+        "date": "2026-01-09"
+      },
+      {
+        "event": "Season 3 Deadline",
+        "date": "2026-02-25"
+      },
+      {
+        "event": "Season 3 Completed",
+        "date": "2026-03-15"
+      }
+    ],
+    "notes": "✅ Season 3 already concluded (Jan-Feb 2026). Season 4 likely in Jan 2027. Teams of 3; 10-slide PPT. ₹2.25L winner + PPI.",
+    "alerts": []
+  },
+  {
+    "id": "dr-reddys-destination",
+    "name": "Destination",
+    "company": "Dr. Reddy's",
+    "category": "Pharma",
+    "platform": "Unstop",
+    "estimatedLaunch": {
+      "start": 8,
+      "end": 10
+    },
+    "status": "not_announced",
+    "urls": {
+      "unstop": "https://unstop.com/competitions?searchQuery=Destination+Dr+Reddys",
+      "company": "https://www.drreddys.com/careers"
+    },
+    "searchKeywords": [
+      "Dr Reddy's Destination",
+      "Dr Reddys case competition 2026"
+    ],
+    "lastChecked": "2026-06-14T14:04:18.921Z",
+    "timeline": [],
+    "notes": "Edition 3.0 expected. Multiple tracks: Management, Engineering, Pharma. 1st-year MBA. Grand Finale in Hyderabad.",
+    "alerts": []
+  },
+  {
+    "id": "reliance-tup",
+    "name": "TUP (The Ultimate Pitch)",
+    "company": "Reliance",
+    "category": "Conglomerate",
+    "platform": "Unstop",
+    "estimatedLaunch": {
+      "start": 10,
+      "end": 11
+    },
+    "status": "not_announced",
+    "urls": {
+      "unstop": "https://unstop.com/competitions?searchQuery=Reliance+TUP",
+      "company": "https://reliancetup.in"
+    },
+    "searchKeywords": [
+      "Reliance TUP",
+      "Reliance Ultimate Pitch 2026"
+    ],
+    "lastChecked": "2026-06-14T14:04:22.382Z",
+    "timeline": [],
+    "notes": "TUP XII expected. Teams of 1-4; elevator pitch → video pitch → elimination → semi-finals → Grand Finale at Reliance Corporate Park, Navi Mumbai.",
+    "alerts": []
+  },
+  {
+    "id": "nomura-nav-nirmaan",
+    "name": "Nav Nirmaan / IAG Case Contest",
+    "company": "Nomura",
+    "category": "Investment Banking",
+    "platform": "Campus Invite",
+    "estimatedLaunch": {
+      "start": 9,
+      "end": 11
+    },
+    "status": "not_announced",
+    "urls": {
+      "unstop": "https://unstop.com/competitions?searchQuery=Nomura",
+      "company": "https://www.nomura.com/careers/"
+    },
+    "searchKeywords": [
+      "Nomura Nav Nirmaan",
+      "Nomura IAG Case Study 2026",
+      "Nomura case competition"
+    ],
+    "lastChecked": "2026-06-14T14:04:27.584Z",
+    "timeline": [],
+    "notes": "⚠️ 'Nav Nirmaan' name unconfirmed. Nomura hosts invite-only IB case contests at select B-schools. Check with campus placement cell.",
+    "alerts": []
+  },
+  {
+    "id": "jnj-imagivators",
+    "name": "Imagivators",
+    "company": "Johnson & Johnson",
+    "category": "Healthcare/FMCG",
+    "platform": "Unstop",
+    "estimatedLaunch": {
+      "start": 8,
+      "end": 9
+    },
+    "status": "not_announced",
+    "urls": {
+      "unstop": "https://unstop.com/competitions?searchQuery=J%26J+Imagivators",
+      "company": "https://www.careers.jnj.com"
+    },
+    "searchKeywords": [
+      "J&J Imagivators",
+      "Johnson Johnson Imagivators 2026"
+    ],
+    "lastChecked": "2026-06-14T14:04:34.711Z",
+    "timeline": [],
+    "notes": "Season 5 expected. Immersive 2-day experience at J&J Mumbai HQ. Gamified assessment → PPIs for summer internships. 1st-year MBA.",
+    "alerts": []
+  },
+  {
+    "id": "cummins-redefine",
+    "name": "Redefine",
+    "company": "Cummins",
+    "category": "Manufacturing/Engineering",
+    "platform": "Unstop",
+    "estimatedLaunch": {
+      "start": 9,
+      "end": 10
+    },
+    "status": "not_announced",
+    "urls": {
+      "unstop": "https://unstop.com/competitions?searchQuery=Cummins+Redefine",
+      "company": "https://www.cummins.com/careers"
+    },
+    "searchKeywords": [
+      "Cummins Redefine",
+      "Cummins case competition 2026"
+    ],
+    "lastChecked": "2026-06-14T14:04:38.190Z",
+    "timeline": [],
+    "notes": "1st & 2nd year MBA from select B-schools. Quiz → case study → campus evaluation → Grand Finale in Pune.",
+    "alerts": []
+  },
+  {
+    "id": "vguard-big-idea",
+    "name": "Big Idea",
+    "company": "V-Guard",
+    "category": "Electronics/Electricals",
+    "platform": "Unstop",
+    "estimatedLaunch": {
+      "start": 7,
+      "end": 8
+    },
+    "status": "not_announced",
+    "urls": {
+      "unstop": "https://unstop.com/competitions?searchQuery=V-Guard+Big+Idea",
+      "company": "https://www.vguard.in/careers"
+    },
+    "searchKeywords": [
+      "V-Guard Big Idea",
+      "V-Guard case competition 2026"
+    ],
+    "lastChecked": "2026-06-14T14:04:41.590Z",
+    "timeline": [],
+    "notes": "16th edition expected. Business Plan + Tech Design categories. Grand Finale in Kochi. Reg typically closes mid-Aug.",
+    "alerts": []
+  },
+  {
+    "id": "kenvue-future-leadership",
+    "name": "Future Leader Identification",
+    "company": "Kenvue",
+    "category": "Consumer Health",
+    "platform": "Unstop",
+    "estimatedLaunch": {
+      "start": 8,
+      "end": 9
+    },
+    "status": "not_announced",
+    "urls": {
+      "unstop": "https://unstop.com/competitions?searchQuery=Kenvue+Future+Leader",
+      "company": "https://www.kenvue.com/careers"
+    },
+    "searchKeywords": [
+      "Kenvue Future Leader",
+      "Kenvue Future Leadership 2026"
+    ],
+    "lastChecked": "2026-06-14T14:04:46.012Z",
+    "timeline": [],
+    "notes": "Invite-only to specific B-schools. 1st-year MBA. Online assessment (behavioral, cognitive, marketing, sales) → PPIs for summer internships.",
+    "alerts": []
+  },
+  {
+    "id": "greaves-think-beyond",
+    "name": "Think Beyond / Changemakers",
+    "company": "Greaves Cotton",
+    "category": "Manufacturing/Engineering",
+    "platform": "Unstop",
+    "estimatedLaunch": {
+      "start": 9,
+      "end": 10
+    },
+    "status": "not_announced",
+    "urls": {
+      "unstop": "https://unstop.com/competitions?searchQuery=Greaves+Cotton",
+      "company": "https://www.greavescotton.com/careers"
+    },
+    "searchKeywords": [
+      "Greaves Cotton Think Beyond",
+      "Greaves Cotton Changemakers 2026"
+    ],
+    "lastChecked": "2026-06-14T14:04:51.407Z",
+    "timeline": [],
+    "notes": "⚠️ 'Think Beyond' name unconfirmed. Greaves Cotton previously hosted 'Changemakers of Tomorrow'. May be discontinued or rebranded.",
+    "alerts": []
+  },
+  {
+    "id": "act-actapult",
+    "name": "ACTapult",
+    "company": "ACT Fibernet",
+    "category": "Telecom/ISP",
+    "platform": "Unstop",
+    "estimatedLaunch": {
+      "start": 8,
+      "end": 9
+    },
+    "status": "not_announced",
+    "urls": {
+      "unstop": "https://unstop.com/competitions?searchQuery=ACTapult",
+      "company": "https://www.actcorp.in/careers"
+    },
+    "searchKeywords": [
+      "ACT ACTapult",
+      "ACT Fibernet ACTapult 2026"
+    ],
+    "lastChecked": "2026-06-14T14:04:55.667Z",
+    "timeline": [],
+    "notes": "⚠️ May be on hiatus — no 2025 edition found. Monitor Unstop and ACT Fibernet socials.",
+    "alerts": []
+  },
+  {
+    "id": "reckitt-career-compass",
+    "name": "Career Compass",
+    "company": "Reckitt",
+    "category": "FMCG",
+    "platform": "InsideIIM",
+    "estimatedLaunch": {
+      "start": 6,
+      "end": 7
+    },
+    "status": "not_announced",
+    "urls": {
+      "unstop": "https://unstop.com/competitions?searchQuery=Reckitt+Career+Compass",
+      "company": "https://www.reckitt.com/careers/"
+    },
+    "searchKeywords": [
+      "Reckitt Career Compass",
+      "Reckitt case competition 2026"
+    ],
+    "lastChecked": "2026-06-14T14:04:59.620Z",
+    "timeline": [],
+    "notes": "Hosted on InsideIIM/InsideKampus, NOT primarily Unstop. Campus-specific, invite-only. Workshop → Live Business Challenge → Presentation.",
+    "alerts": []
+  },
+  {
+    "id": "abg-stratos",
+    "name": "Stratos",
+    "company": "Aditya Birla Group",
+    "category": "Conglomerate",
+    "platform": "Unstop",
+    "estimatedLaunch": {
+      "start": 8,
+      "end": 9
+    },
+    "status": "not_announced",
+    "urls": {
+      "unstop": "https://unstop.com/competitions?searchQuery=Aditya+Birla+Stratos",
+      "company": "https://www.adityabirla.com/careers"
+    },
+    "searchKeywords": [
+      "Aditya Birla Stratos",
+      "ABG Stratos 2026",
+      "Deloitte Stratos"
+    ],
+    "lastChecked": "2026-06-14T14:05:04.030Z",
+    "timeline": [],
+    "notes": "⚠️ Stratos is actually by Aditya Birla Group, NOT Deloitte. 1st-year MBA from select B-schools; teams of 3. Business simulation → Grand Finale in Mumbai.",
+    "alerts": []
+  },
+  {
+    "id": "marico-otw",
+    "name": "Over The Wall",
+    "company": "Marico",
+    "category": "FMCG",
+    "platform": "Unstop",
+    "estimatedLaunch": {
+      "start": 8,
+      "end": 9
+    },
+    "status": "not_announced",
+    "urls": {
+      "unstop": "https://unstop.com/competitions?searchQuery=Marico+Over+The+Wall",
+      "company": "https://marico.com/careers"
+    },
+    "searchKeywords": [
+      "Marico Over the Wall",
+      "Marico OTW 2026"
+    ],
+    "lastChecked": "2026-06-14T14:05:09.976Z",
+    "timeline": [],
+    "notes": "⚠️ 'Over The Wall' is Marico's competition, NOT HUL's. Teams of 2-3; quiz → idea submission → campus face-off → Grand Finale. HUL runs L.I.M.E. instead.",
+    "alerts": []
+  },
+  {
+    "id": "xiaomi-summit",
+    "name": "Summit",
+    "company": "Xiaomi",
+    "category": "Tech/Consumer Electronics",
+    "platform": "Unstop",
+    "estimatedLaunch": {
+      "start": 8,
+      "end": 10
+    },
+    "status": "not_announced",
+    "urls": {
+      "unstop": "https://unstop.com/competitions?searchQuery=Xiaomi+Summit",
+      "company": "https://www.mi.com/in/about/careers"
+    },
+    "searchKeywords": [
+      "Xiaomi Summit",
+      "Xiaomi case competition 2026"
+    ],
+    "lastChecked": "2026-06-14T14:05:14.518Z",
+    "timeline": [],
+    "notes": "Strategy/marketing case competition; teams of 2. Screening quiz → campus/cluster rounds → Grand Finale at Xiaomi HQ Bangalore. PPIs.",
+    "alerts": []
+  },
+  {
+    "id": "loreal-brandstorm",
+    "name": "Brandstorm",
+    "company": "L'Oréal",
+    "category": "FMCG/Beauty",
+    "platform": "Unstop",
+    "estimatedLaunch": {
+      "start": 7,
+      "end": 9
+    },
+    "status": "not_announced",
+    "urls": {
+      "unstop": "https://unstop.com/competitions?searchQuery=L%27Oreal+Brandstorm",
+      "company": "https://www.loreal.com/en/careers/"
+    },
+    "searchKeywords": [
+      "L'Oreal Brandstorm",
+      "Brandstorm 2026 India"
+    ],
+    "lastChecked": "2026-06-14T14:05:20.235Z",
+    "timeline": [],
+    "notes": "⚠️ Brandstorm is L'Oréal's global competition, NOT Marico's. Global innovation competition with India chapter.",
+    "alerts": []
+  },
+  {
+    "id": "itc-interrobang",
+    "name": "Interrobang",
+    "company": "ITC",
+    "category": "FMCG/Conglomerate",
+    "platform": "Unstop",
+    "estimatedLaunch": {
+      "start": 8,
+      "end": 9
+    },
+    "status": "not_announced",
+    "urls": {
+      "unstop": "https://unstop.com/competitions?searchQuery=ITC+Interrobang",
+      "company": "https://www.itcportal.com/careers/"
+    },
+    "searchKeywords": [
+      "ITC Interrobang",
+      "ITC case competition 2026"
+    ],
+    "lastChecked": "2026-06-14T14:05:24.230Z",
+    "timeline": [],
+    "notes": "Season 16 expected. Teams of 3-4 from premier B-schools. Marketing, HR, SCM tracks. Campus Interrojam → national round. PPIs.",
+    "alerts": []
+  },
+  {
+    "id": "pidilite-bond",
+    "name": "Challenge (Bond with Pidilite)",
+    "company": "Pidilite",
+    "category": "Manufacturing/Adhesives",
+    "platform": "Unstop",
+    "estimatedLaunch": {
+      "start": 9,
+      "end": 10
+    },
+    "status": "not_announced",
+    "urls": {
+      "unstop": "https://unstop.com/competitions?searchQuery=Pidilite",
+      "company": "https://www.pidilite.com/careers"
+    },
+    "searchKeywords": [
+      "Pidilite Challenge",
+      "Bond with Pidilite 2026"
+    ],
+    "lastChecked": "2026-06-14T14:05:28.001Z",
+    "timeline": [],
+    "notes": "⚠️ Official name may be 'Bond with Pidilite'. May not be annual — editions in 2020, 2023. Monitor Unstop.",
+    "alerts": []
+  },
+  {
+    "id": "ey-quest",
+    "name": "Quest",
+    "company": "EY-Parthenon",
+    "category": "Consulting",
+    "platform": "Unstop",
+    "estimatedLaunch": {
+      "start": 9,
+      "end": 11
+    },
+    "status": "not_announced",
+    "urls": {
+      "unstop": "https://unstop.com/competitions?searchQuery=EY+Quest",
+      "company": "https://www.ey.com/en_in/careers"
+    },
+    "searchKeywords": [
+      "EY Quest",
+      "EY Parthenon Quest 2026"
+    ],
+    "lastChecked": "2026-06-14T14:05:33.902Z",
+    "timeline": [],
+    "notes": "Final-year MBA; teams of 2-3. Quiz → case submission (2-5 slides) → campus presentation. PPIs/internships with EY.",
+    "alerts": []
+  },
+  {
+    "id": "indigo-aspiring-leaders",
+    "name": "Aspiring Leaders",
+    "company": "IndiGo",
+    "category": "Aviation",
+    "platform": "Unstop",
+    "estimatedLaunch": {
+      "start": 9,
+      "end": 10
+    },
+    "status": "not_announced",
+    "urls": {
+      "unstop": "https://unstop.com/competitions?searchQuery=IndiGo+Aspiring+Leaders",
+      "company": "https://www.goindigo.in/information/career.html"
+    },
+    "searchKeywords": [
+      "IndiGo Aspiring Leaders",
+      "IndiGo IAL 2026"
+    ],
+    "lastChecked": "2026-06-14T14:05:37.612Z",
+    "timeline": [],
+    "notes": "⚠️ Primarily a hiring challenge, not a traditional case competition. Individual participation. CV shortlisting → online assessment → case PPT → leadership interaction.",
+    "alerts": []
+  }
+]

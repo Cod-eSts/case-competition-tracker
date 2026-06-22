@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Case Competition Tracker 2026</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🏆</text></svg>" />
+</head>
+<body>
+  <!-- ══════════════════════════════════════════════════════════════
+       TOAST CONTAINER
+       ══════════════════════════════════════════════════════════════ -->
+  <div id="toast-container" class="toast-container"></div>
+
+  <!-- ══════════════════════════════════════════════════════════════
+       HERO HEADER
+       ══════════════════════════════════════════════════════════════ -->
+  <header class="hero">
+    <div class="hero__bg"></div>
+    <div class="hero__noise"></div>
+    <div class="hero__content">
+      <div class="hero__top-bar">
+        <div class="hero__logo">
+          <span class="hero__logo-icon">🏆</span>
+          <span class="hero__logo-text">CompTrack</span>
+        </div>
+        <div class="hero__actions">
+          <button class="btn btn--crawl" id="btn-crawl" onclick="triggerCrawl()">
+            <svg class="btn__icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+              <path d="M23 4v6h-6"/><path d="M1 20v-6h6"/>
+              <path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/>
+            </svg>
+            <span class="btn__label">Run Crawl Now</span>
+            <span class="btn__loader" id="crawl-loader"></span>
+          </button>
+          <div class="alert-bell" id="alert-bell">
+            <button class="alert-bell__btn" onclick="toggleAlerts()">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/>
+                <path d="M13.73 21a2 2 0 0 1-3.46 0"/>
+              </svg>
+              <span class="alert-bell__badge" id="alert-badge">0</span>
+            </button>
+            <div class="alert-dropdown" id="alert-dropdown">
+              <div class="alert-dropdown__header">
+                <h3>Notifications</h3>
+                <button class="alert-dropdown__clear" onclick="clearAlerts()">Clear all</button>
+              </div>
+              <div class="alert-dropdown__list" id="alert-list">
+                <div class="alert-dropdown__empty">No new notifications</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero__main">
+        <h1 class="hero__title">
+          <span class="hero__title-line">Case Competition</span>
+          <span class="hero__title-line hero__title-line--gradient">Tracker 2026</span>
+        </h1>
+        <p class="hero__subtitle">Real-time monitoring &amp; alerts for top case competitions across India</p>
+
+        <div class="stats-row" id="stats-row">
+          <div class="stat-card animate-in">
+            <div class="stat-card__value" id="stat-total">—</div>
+            <div class="stat-card__label">Total Competitions</div>
+          </div>
+          <div class="stat-card animate-in" style="animation-delay:.1s">
+            <div class="stat-card__value" id="stat-upcoming">—</div>
+            <div class="stat-card__label">Upcoming</div>
+          </div>
+          <div class="stat-card animate-in" style="animation-delay:.2s">
+            <div class="stat-card__value stat-card__value--live" id="stat-live">—</div>
+            <div class="stat-card__label">Live Now</div>
+            <span class="stat-card__pulse"></span>
+          </div>
+          <div class="stat-card animate-in" style="animation-delay:.3s">
+            <div class="stat-card__value" id="stat-completed">—</div>
+            <div class="stat-card__label">Completed</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ══════════════════════════════════════════════════════════════
+       MAIN CONTENT
+       ══════════════════════════════════════════════════════════════ -->
+  <main class="main">
+    <!-- ── FILTER BAR ── -->
+    <section class="filter-bar" id="filter-bar">
+      <div class="filter-bar__search">
+        <svg class="filter-bar__search-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+          <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+        </svg>
+        <input
+          type="text"
+          id="search-input"
+          class="filter-bar__input"
+          placeholder="Search competitions, companies…"
+          oninput="filterCompetitions()"
+        />
+      </div>
+      <div class="filter-bar__controls">
+        <div class="filter-pills" id="status-pills">
+          <button class="filter-pill filter-pill--active" data-status="all" onclick="setStatusFilter(this)">All</button>
+          <button class="filter-pill" data-status="not_announced" onclick="setStatusFilter(this)">
+            <span class="filter-pill__dot filter-pill__dot--not_announced"></span>Not Announced
+          </button>
+          <button class="filter-pill" data-status="registration_open" onclick="setStatusFilter(this)">
+            <span class="filter-pill__dot filter-pill__dot--registration_open"></span>Registration Open
+          </button>
+          <button class="filter-pill" data-status="in_progress" onclick="setStatusFilter(this)">
+            <span class="filter-pill__dot filter-pill__dot--in_progress"></span>In Progress
+          </button>
+          <button class="filter-pill" data-status="completed" onclick="setStatusFilter(this)">
+            <span class="filter-pill__dot filter-pill__dot--completed"></span>Completed
+          </button>
+        </div>
+        <div class="filter-bar__category">
+          <select id="category-select" class="filter-bar__select" onchange="filterCompetitions()">
+            <option value="all">All Categories</option>
+          </select>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── COMPETITION GRID ── -->
+    <section class="grid-section">
+      <div class="grid" id="competition-grid">
+        <!-- skeleton loaders rendered by JS -->
+      </div>
+      <div class="grid__empty" id="grid-empty" style="display:none">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" style="width:48px;height:48px;margin-bottom:12px;opacity:.3">
+          <path d="M10.29 3.86L1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/>
+          <line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/>
+        </svg>
+        <p>No competitions match your filters</p>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════════════════════
+         TIMELINE SECTION
+         ══════════════════════════════════════════════════════════════ -->
+    <section class="timeline-section" id="timeline-section">
+      <div class="section-header">
+        <h2 class="section-title">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width:24px;height:24px">
+            <rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/>
+            <line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/>
+          </svg>
+          2026 Launch Timeline
+        </h2>
+        <p class="section-subtitle">Estimated launch windows for all tracked competitions</p>
+      </div>
+      <div class="timeline-scroll" id="timeline-scroll">
+        <div class="timeline" id="timeline">
+          <!-- rendered by JS -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ══════════════════════════════════════════════════════════════
+       FOOTER
+       ══════════════════════════════════════════════════════════════ -->
+  <footer class="footer">
+    <div class="footer__inner">
+      <div class="footer__left">
+        <span class="footer__logo">🏆 CompTrack</span>
+        <span class="footer__divider">·</span>
+        <span class="footer__info" id="footer-last-crawl">Last crawl: —</span>
+        <span class="footer__divider">·</span>
+        <span class="footer__info" id="footer-next-crawl">Next crawl: —</span>
+      </div>
+      <div class="footer__right">
+        <span class="footer__sse-status" id="footer-sse">
+          <span class="footer__sse-dot"></span>
+          Connecting…
+        </span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
